@@ -14,6 +14,6 @@ defmodule TestUsedInputWeb.FormLiveTest do
 
     # Assert that the error message is displayed
     assert render(view) =~ "should be at least 5 character(s)"
-    refute render(view) =~ "should be at least 10 character(s)"
+    refute render(view) =~ "be blank"
   end
 end

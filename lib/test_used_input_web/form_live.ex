@@ -28,6 +28,7 @@ defmodule TestUsedInputWeb.FormLive do
          last_name: :string
        }}
       |> Ecto.Changeset.cast(params, [:first_name, :last_name])
+      |> Ecto.Changeset.validate_required([:first_name, :last_name])
       |> Ecto.Changeset.validate_length(:first_name, min: 5)
       |> Ecto.Changeset.validate_length(:last_name, min: 10)
 
